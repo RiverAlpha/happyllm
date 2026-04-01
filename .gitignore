@@ -1,0 +1,6 @@
+*.pth
+*.bin
+*.weights
+*.onnx
+*.ckpt
+*.h5

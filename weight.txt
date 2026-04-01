@@ -1,0 +1,113 @@
+Loading /content/my_nano_model/model_weights.pth...
+Exported: tok_embeddings.weight | Shape: [6144, 768] | Size: 4718592 floats
+Exported: layers.0.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.0.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.0.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.0.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.0.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.0.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.0.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.0.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.0.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.1.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.1.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.1.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.1.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.1.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.1.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.1.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.1.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.1.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.2.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.2.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.2.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.2.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.2.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.2.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.2.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.2.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.2.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.3.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.3.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.3.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.3.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.3.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.3.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.3.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.3.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.3.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.4.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.4.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.4.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.4.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.4.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.4.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.4.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.4.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.4.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.5.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.5.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.5.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.5.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.5.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.5.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.5.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.5.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.5.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.6.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.6.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.6.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.6.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.6.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.6.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.6.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.6.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.6.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.7.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.7.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.7.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.7.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.7.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.7.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.7.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.7.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.7.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.8.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.8.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.8.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.8.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.8.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.8.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.8.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.8.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.8.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.9.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.9.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.9.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.9.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.9.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.9.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.9.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.9.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.9.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.10.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.10.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.10.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.10.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.10.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.10.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.10.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.10.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.10.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.11.attention.wq.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.11.attention.wk.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.11.attention.wv.weight | Shape: [384, 768] | Size: 294912 floats
+Exported: layers.11.attention.wo.weight | Shape: [768, 768] | Size: 589824 floats
+Exported: layers.11.feed_forward.w1.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.11.feed_forward.w2.weight | Shape: [768, 2048] | Size: 1572864 floats
+Exported: layers.11.feed_forward.w3.weight | Shape: [2048, 768] | Size: 1572864 floats
+Exported: layers.11.attention_norm.weight | Shape: [768] | Size: 768 floats
+Exported: layers.11.ffn_norm.weight | Shape: [768] | Size: 768 floats
+Exported: norm.weight | Shape: [768] | Size: 768 floats
+Exported: output.weight | Shape: [6144, 768] | Size: 4718592 floats
+Conversion complete!
